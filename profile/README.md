@@ -1,9 +1,5 @@
+![MVG AI Agent Governance Ecosystem](https://raw.githubusercontent.com/mvg-ai-governance/ecosystem/main/assets/images/mvg-banner-en.png)
 
-# MVG AI Agent Governance Ecosystem
-
-### Minimum Viable Governance
-
-**Autonomy without chaos.**
 
 Knowledge • Education • Technology • Applied Research • Community
 
