@@ -167,6 +167,17 @@ A professional with more than four decades of experience in information technolo
 
 [Meet the founder](https://github.com/mvg-ai-governance/ecosystem/blob/main/docs/en/FOUNDER.md)
 
+## Institutional Contact
+
+For sponsorship, funding, institutional partnerships,
+cooperation or professional collaboration proposals,
+please contact the founder of the ecosystem directly.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Email: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Professional LinkedIn Profile](https://www.linkedin.com/in/paulo-henrique-80477644/)
+  
 ## Licensing and Intellectual Property
 
 The ecosystem adopts differentiated licensing regimes based on the nature and purpose of its intellectual assets.
@@ -188,7 +199,7 @@ We believe that Brazil, working alongside other countries, can actively contribu
 
 **MVG AI Agent Governance Ecosystem**
 
-João Pessoa — Paraíba — Brazil
+João Pessoa - Paraíba - Brazil
 
 An independent initiative with a global vision.
 
