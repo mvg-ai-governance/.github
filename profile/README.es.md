@@ -166,6 +166,17 @@ Profesional con más de cuatro décadas de experiencia en tecnologías de la inf
 
 [Conoce al fundador](https://github.com/mvg-ai-governance/ecosystem/blob/main/docs/es/FOUNDER.md)
 
+## Contacto institucional
+
+Para propuestas de patrocinio, financiación, alianzas
+institucionales, cooperación o colaboración profesional,
+contacta directamente con el fundador del ecosistema.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- Correo electrónico: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Perfil profesional en LinkedIn](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
 ## Licenciamiento y propiedad intelectual
 
 El ecosistema adopta diferentes regímenes de licenciamiento, considerando la naturaleza y la finalidad de sus activos intelectuales.
