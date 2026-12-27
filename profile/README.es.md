@@ -1,9 +1,4 @@
-
-# Ecosistema MVG Gobernanza de Agentes de IA
-
-### Minimum Viable Governance
-
-**Autonomía sin caos.**
+![Ecosistema MVG Gobernanza de Agentes de IA](https://raw.githubusercontent.com/mvg-ai-governance/ecosystem/main/assets/images/mvg-banner-es.png)
 
 Conocimiento • Educación • Tecnología • Investigación Aplicada • Comunidad
 
