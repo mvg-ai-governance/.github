@@ -166,6 +166,17 @@ Profissional com mais de quatro décadas de experiência em tecnologia da inform
 
 [Conheça o fundador](https://github.com/mvg-ai-governance/ecosystem/blob/main/docs/pt-br/FOUNDER.md)
 
+## Contato institucional
+
+Para propostas de patrocínio, financiamento, parcerias
+institucionais, cooperação ou colaboração profissional,
+entre em contato diretamente com o fundador do ecossistema.
+
+**Paulo Henrique do Espírito Santo Silva**
+
+- E-mail: [phessilva@gmail.com](mailto:phessilva@gmail.com)
+- [Perfil profissional no LinkedIn](https://www.linkedin.com/in/paulo-henrique-80477644/)
+
 ## Licenciamento e propriedade intelectual
 
 O ecossistema adota regimes diferenciados de licenciamento, considerando a natureza e a finalidade de seus ativos intelectuais.
